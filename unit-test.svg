@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
 <style>
-  .tile{fill:#12A0AD;}
+  .tile{fill:#12A0AD;fill-opacity:0.12;}
   .f{fill:#12A0AD}
   .s{fill:none;stroke:#12A0AD}
   @media (prefers-color-scheme:dark){
-    .tile{fill:#17B2C0;}
+    .tile{fill:#17B2C0;fill-opacity:0.16;}
     .f{fill:#17B2C0}
     .s{stroke:#17B2C0}
   }
 </style>
 <rect class="tile" width="48" height="48" rx="12"/>
 
-      <path d="M15.2 24.8 L21.4 31 L33.2 17.9" fill="none" stroke="#FFFFFF"
-        stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path class="s" d="M14.8 24.6 L21 30.8 L33.4 17.6" stroke-width="6.2"
+        stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
