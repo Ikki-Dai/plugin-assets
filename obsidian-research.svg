@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
 <style>
-  .tile{fill:#9A4AC6;fill-opacity:0.12;}
-  .f{fill:#9A4AC6}
-  .s{fill:none;stroke:#9A4AC6}
+  .tile{fill:#D6459C;fill-opacity:0.12;}
+  .f{fill:#D6459C}
+  .s{fill:none;stroke:#D6459C}
   @media (prefers-color-scheme:dark){
-    .tile{fill:#C88CE8;fill-opacity:0.16;}
-    .f{fill:#C88CE8}
-    .s{stroke:#C88CE8}
+    .tile{fill:#F085C0;fill-opacity:0.16;}
+    .f{fill:#F085C0}
+    .s{stroke:#F085C0}
   }
 </style>
 <rect class="tile" width="48" height="48" rx="12"/>
