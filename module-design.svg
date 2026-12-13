@@ -1,1 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#E7F6F0"/><g stroke="#E7F6F0" stroke-width="1.6" stroke-linejoin="round"><path d="M24 11.2 L35.8 17.9 L24 24.6 L12.2 17.9 Z" fill="#12A36B"/><path d="M12.2 17.9 L24 24.6 L24 37.4 L12.2 30.7 Z" fill="#0B8455"/><path d="M35.8 17.9 L24 24.6 L24 37.4 L35.8 30.7 Z" fill="#0E9160"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+<style>
+  .tile{fill:#0E9E68;fill-opacity:0.12;}
+  .f{fill:#0E9E68}
+  .s{fill:none;stroke:#0E9E68}
+  @media (prefers-color-scheme:dark){
+    .tile{fill:#46D6A4;fill-opacity:0.16;}
+    .f{fill:#46D6A4}
+    .s{stroke:#46D6A4}
+  }
+</style>
+<rect class="tile" width="48" height="48" rx="12"/>
+
+      <path d="M24 11.4 L35.4 17.9 L24 24.4 L12.6 17.9 Z" style="fill:#17B078"/>
+      <path d="M12.6 19.1 L23 24.9 L23 36.2 L12.6 30.4 Z" style="fill:#0E9660"/>
+      <path d="M35.4 19.1 L25 24.9 L25 36.2 L35.4 30.4 Z" style="fill:#12A36B"/>
+</svg>

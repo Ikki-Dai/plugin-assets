@@ -1,1 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#F3E8F7"/><g stroke="#8E3BB8" stroke-width="4.4" stroke-linecap="round" fill="none"><path d="M24 14.6 L14.6 32.6"/><path d="M24 14.6 L33.4 32.6"/><path d="M20.6 30.4 Q24 24.8 27.4 30.4"/></g><g fill="#8E3BB8"><circle cx="24" cy="13.4" r="5.2"/><circle cx="13.6" cy="33.8" r="5.2"/><circle cx="34.4" cy="33.8" r="5.2"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+<style>
+  .tile{fill:#9A4AC6;fill-opacity:0.12;}
+  .f{fill:#9A4AC6}
+  .s{fill:none;stroke:#9A4AC6}
+  @media (prefers-color-scheme:dark){
+    .tile{fill:#C88CE8;fill-opacity:0.16;}
+    .f{fill:#C88CE8}
+    .s{stroke:#C88CE8}
+  }
+</style>
+<rect class="tile" width="48" height="48" rx="12"/>
+
+      <g class="s" fill="none" stroke-width="4" stroke-linecap="round">
+        <path d="M24 14.4 L15.6 32.2"/>
+        <path d="M24 14.4 L32.4 32.2"/>
+        <path d="M21 30 Q24 25.2 27 30"/>
+      </g>
+      <g class="f">
+        <circle cx="24" cy="13.6" r="4.5"/>
+        <circle cx="15.6" cy="33" r="4.5"/>
+        <circle cx="32.4" cy="33" r="4.5"/>
+      </g>
+</svg>

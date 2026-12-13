@@ -1,1 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#EFEBFC"/><circle cx="20.8" cy="20.2" r="9.3" fill="none" stroke="#5B4BD6" stroke-width="3.6"/><g stroke="#5B4BD6" stroke-width="2.3" stroke-linecap="round"><path d="M16.4 16.2 H25.2"/><path d="M16.4 20.4 H25.2"/><path d="M16.4 24.6 H22.2"/></g><path d="M27.4 26.8 L35.8 35.2" stroke="#5B4BD6" stroke-width="4.3" stroke-linecap="round" fill="none"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+<style>
+  .tile{fill:#6C5CE7;fill-opacity:0.12;}
+  .f{fill:#6C5CE7}
+  .s{fill:none;stroke:#6C5CE7}
+  @media (prefers-color-scheme:dark){
+    .tile{fill:#9A8CFF;fill-opacity:0.16;}
+    .f{fill:#9A8CFF}
+    .s{stroke:#9A8CFF}
+  }
+</style>
+<rect class="tile" width="48" height="48" rx="12"/>
+
+      <circle class="s" cx="20" cy="19" r="8.4" stroke-width="4.4"/>
+      <g class="s" stroke-width="2.6" stroke-linecap="round">
+        <path d="M15.6 14.9 H24.4"/>
+        <path d="M15.6 19 H24.4"/>
+        <path d="M15.6 23.1 H21.4"/>
+      </g>
+      <path class="s" d="M26.7 25.7 L33.8 32.8" stroke-width="5.2" stroke-linecap="round"/>
+</svg>
