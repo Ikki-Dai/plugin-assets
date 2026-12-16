@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+<style>
+  .tile{fill:#E8590C;fill-opacity:0.12;}
+  .f{fill:#E8590C}
+  .s{fill:none;stroke:#E8590C}
+  @media (prefers-color-scheme:dark){
+    .tile{fill:#FF8A4C;fill-opacity:0.16;}
+    .f{fill:#FF8A4C}
+    .s{stroke:#FF8A4C}
+  }
+</style>
+<rect class="tile" width="48" height="48" rx="12"/>
+
+      <!-- 纸飞机（发送请求） -->
+      <g class="f" transform="translate(10.46 11) scale(1.0833)"><path d="M2.01 21 23 12 2.01 3 2 10l15 2-15 2z"/></g>
+</svg>
